@@ -1,12 +1,19 @@
 package com.example.GestiondeProjetsAgile.entity;
 
 import jakarta.persistence.*;
+import lombok.*;
+
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
 @Entity
 @Table(name = "product_backlog")
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class ProductBacklog {
 
     @Id
@@ -22,18 +29,11 @@ public class ProductBacklog {
     private LocalDateTime dateCreation;
 
     @OneToMany(mappedBy = "backlog", cascade = CascadeType.ALL, orphanRemoval = true)
+    @Builder.Default
     private List<Epic> epics = new ArrayList<>();
 
     @PrePersist
     void onCreate() {
         this.dateCreation = LocalDateTime.now();
     }
-
-    public Long getId() { return id; }
-    public String getNom() { return nom; }
-    public void setNom(String nom) { this.nom = nom; }
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
-    public LocalDateTime getDateCreation() { return dateCreation; }
-    public List<Epic> getEpics() { return epics; }
 }

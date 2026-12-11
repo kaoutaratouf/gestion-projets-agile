@@ -1,7 +1,9 @@
 package com.example.GestiondeProjetsAgile.dto.response;
 
-import java.time.LocalDateTime;
+import lombok.Builder;
 
+import java.time.LocalDateTime;
+@Builder
 public record BacklogResponse(
         Long id,
         String nom,
