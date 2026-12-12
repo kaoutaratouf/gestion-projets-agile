@@ -28,6 +28,17 @@ public class ProductBacklog {
     @Column(name = "date_creation", nullable = false, updatable = false)
     private LocalDateTime dateCreation;
 
+    @OneToOne
+    @JoinColumn(name = "projet_id")
+    private Project projet;
+
+    public Project getProjet() {
+        return projet;
+    }
+
+    public void setProjet(Project projet) {
+        this.projet = projet;
+    }
     @OneToMany(mappedBy = "backlog", cascade = CascadeType.ALL, orphanRemoval = true)
     @Builder.Default
     private List<Epic> epics = new ArrayList<>();

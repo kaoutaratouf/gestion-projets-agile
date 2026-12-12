@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.util.HashMap;
 import java.util.Map;
-
+import org.springframework.http.converter.HttpMessageNotReadableException;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -27,11 +27,24 @@ public class GlobalExceptionHandler {
                 .forEach(e -> erreurs.put(e.getField(), e.getDefaultMessage()));
         return ResponseEntity.badRequest().body(erreurs);
     }
+    // 400 : JSON invalide ou valeur d'enum inconnue
+    @ExceptionHandler(HttpMessageNotReadableException.class)
+    public ResponseEntity<Map<String, String>> handleUnreadable(HttpMessageNotReadableException ex) {
+        return ResponseEntity.badRequest()
+                .body(Map.of("erreur", "Requête invalide : JSON mal formé ou valeur non reconnue"));
+    }
 
     // 500 : toute autre erreur non prévue
     @ExceptionHandler(Exception.class)
     public ResponseEntity<Map<String, String>> handleGeneric(Exception ex) {
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
                 .body(Map.of("erreur", "Une erreur interne est survenue"));
+    }
+
+    // 409 : doublon (email déjà utilisé, membre déjà dans le projet)
+    @ExceptionHandler(DuplicateResourceException.class)
+    public ResponseEntity<Map<String, String>> handleDuplicate(DuplicateResourceException ex) {
+        return ResponseEntity.status(HttpStatus.CONFLICT)
+                .body(Map.of("erreur", ex.getMessage()));
     }
 }
