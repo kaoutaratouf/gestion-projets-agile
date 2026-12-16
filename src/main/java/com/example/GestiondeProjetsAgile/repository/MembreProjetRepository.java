@@ -13,4 +13,5 @@ public interface MembreProjetRepository extends JpaRepository<MembreProjet, Long
     Optional<MembreProjet> findByIdAndProjetId(Long id, Long projetId);
 
     boolean existsByProjetIdAndUserId(Long projetId, Long userId);
+    Optional<MembreProjet> findByProjetIdAndUserId(Long projetId, Long userId);
 }

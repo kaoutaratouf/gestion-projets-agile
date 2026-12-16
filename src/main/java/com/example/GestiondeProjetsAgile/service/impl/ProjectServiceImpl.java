@@ -1,9 +1,12 @@
 
 package com.example.GestiondeProjetsAgile.service.impl;
 
+import com.example.GestiondeProjetsAgile.annotation.Journalise;
 import com.example.GestiondeProjetsAgile.dto.request.ProjectRequest;
 import com.example.GestiondeProjetsAgile.dto.response.ProjectResponse;
 import com.example.GestiondeProjetsAgile.entity.Project;
+import com.example.GestiondeProjetsAgile.entity.enums.ActionJournal;
+import com.example.GestiondeProjetsAgile.entity.enums.TypeEntite;
 import com.example.GestiondeProjetsAgile.mapper.ProjectMapper;
 import com.example.GestiondeProjetsAgile.repository.ProjectRepository;
 import com.example.GestiondeProjetsAgile.service.ProjectService;
@@ -46,6 +49,13 @@ public class ProjectServiceImpl implements ProjectService {
     // CREATE
     @Override
     @Transactional
+    @Journalise(
+            action = ActionJournal.CREATION,
+            entite = TypeEntite.PROJET,
+            projetId = "#result.id()",
+            entiteId = "#result.id()",
+            details = "'Project created'"
+    )
     public ProjectResponse create(ProjectRequest request) {
         Project project = projectMapper.toEntity(request);
 
@@ -57,6 +67,9 @@ public class ProjectServiceImpl implements ProjectService {
     // UPDATE
     @Override
     @Transactional
+    @Journalise(action = ActionJournal.MODIFICATION, entite = TypeEntite.PROJET,
+            projetId = "#id", entiteId = "#id",
+            details = "'Project updated'")
     public ProjectResponse update(Long id, ProjectRequest request) {
         Project project = projectRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Project not found"));
@@ -71,6 +84,9 @@ public class ProjectServiceImpl implements ProjectService {
     // DELETE
     @Override
     @Transactional
+    @Journalise(action = ActionJournal.SUPPRESSION, entite = TypeEntite.PROJET,
+            projetId = "#id", entiteId = "#id",
+            details = "'Project deleted'")
     public void delete(Long id) {
         if (!projectRepository.existsById(id)) {
             throw new ResourceNotFoundException("Project not found");
