@@ -481,3 +481,51 @@ Caused by: org.springframework.data.core.PropertyReferenceException: No property
 	at org.springframework.data.jpa.repository.query.PartTreeJpaQuery.<init>(PartTreeJpaQuery.java:108) ~[spring-data-jpa-4.0.1.jar:4.0.1]
 	... 63 common frames omitted
 
+2026-12-17T19:15:51.973+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 21.0.12.1 with PID 18004 (C:\Users\DELL\Desktop\GestiondeProjetsAgile\target\classes started by DELL in C:\Users\DELL\Desktop\GestiondeProjetsAgile)
+2026-12-17T19:15:51.976+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-17T19:15:52.019+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-17T19:15:52.019+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-17T19:15:52.642+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-17T19:15:52.701+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 7 JPA repository interfaces.
+2026-12-17T19:15:53.305+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-17T19:15:53.316+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-17T19:15:53.317+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-12-17T19:15:53.350+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1330 ms
+2026-12-17T19:15:53.498+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-17T19:15:53.540+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-12-17T19:15:53.873+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-17T19:15:53.896+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-17T19:15:54.026+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@385d1fc8
+2026-12-17T19:15:54.028+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-17T19:15:54.058+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-17T19:15:54.062+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-17T19:15:54.077+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: gestion_projets_agile/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-17T19:15:55.009+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-17T19:15:55.283+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-17T19:15:55.378+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-17T19:15:55.624+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-17T19:15:56.416+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-17T19:15:57.143+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-12-17T19:15:57.207+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-17T19:15:57.212+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 5.651 seconds (process running for 6.348)
+2026-12-17T19:16:47.640+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17T19:16:47.641+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-17T19:16:47.643+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-17T19:19:58.034+01:00  WARN 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'backlogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "{backlogId}"]
+2026-12-17T19:20:00.687+01:00  WARN 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'backlogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "{backlogId}"]
+2026-12-17T19:26:25.437+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-17T19:26:25.459+01:00  INFO 18004 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-17T19:26:25.464+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-17T19:26:25.467+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-17T19:26:25.472+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
