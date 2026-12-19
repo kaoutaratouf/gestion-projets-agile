@@ -1,22 +1,22 @@
-2026-12-18T21:37:21.622+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:37:21.648+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:37:21.867+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2026-12-18T21:37:21.868+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2026-12-18T21:37:27.495+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:37:29.820+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2257 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:37:34.661+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:37:34.722+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:37:34.723+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:37:35.117+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 13247 ms
-2026-12-18T21:37:35.975+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:37:36.255+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
-2026-12-18T21:37:39.076+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:37:39.167+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-18T21:37:39.625+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@166dfde
-2026-12-18T21:37:39.628+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-18T21:37:39.759+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:37:39.773+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:37:39.875+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-19T10:50:09.983+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 21.0.12.1 with PID 12028 (C:\Users\DELL\Desktop\GestiondeProjetsAgile\target\classes started by DELL in C:\Users\DELL\Desktop\GestiondeProjetsAgile)
+2026-12-19T10:50:09.990+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T10:50:10.043+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-19T10:50:10.043+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-19T10:50:10.843+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19T10:50:10.924+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 8 JPA repository interfaces.
+2026-12-19T10:50:11.820+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-19T10:50:11.834+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T10:50:11.834+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-12-19T10:50:11.879+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1835 ms
+2026-12-19T10:50:12.110+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-19T10:50:12.189+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-12-19T10:50:12.743+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-19T10:50:12.783+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-19T10:50:12.959+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c446d8a
+2026-12-19T10:50:12.960+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-19T10:50:13.003+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-19T10:50:13.008+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-19T10:50:13.025+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -28,36 +28,40 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-18T21:37:43.351+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:37:45.565+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:37:45.824+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-18T21:37:49.655+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:37:57.078+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:38:00.433+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:38:00.558+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:38:00.570+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 41.833 seconds (process running for 46.438)
-2026-12-18T21:39:13.944+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
-2026-12-18T21:39:13.955+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:39:13.972+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:39:13.984+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:39:13.992+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-18T21:39:14.011+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-12-18T21:39:14.390+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:39:14.391+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:39:15.465+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:39:15.578+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 104 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:39:16.049+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:39:16.051+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:39:16.051+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:39:16.130+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1733 ms
-2026-12-18T21:39:16.352+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:39:16.440+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:39:16.444+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
-2026-12-18T21:39:16.453+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@59085589
-2026-12-18T21:39:16.454+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
-2026-12-18T21:39:16.459+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:39:16.460+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:39:16.461+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-19T10:50:14.376+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-19T10:50:15.000+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T10:50:15.118+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-19T10:50:15.424+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-19T10:50:16.603+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19T10:50:17.473+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-12-19T10:50:17.542+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-19T10:50:17.547+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 8.076 seconds (process running for 9.113)
+2026-12-19T10:50:40.274+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-19T10:50:40.275+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-19T10:50:40.278+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-19T10:53:54.990+01:00  WARN 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.example.GestiondeProjetsAgile.exception.ResourceNotFoundException: Epic introuvable dans ce backlog]
+2026-12-19T11:04:39.526+01:00  INFO 12028 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2026-12-19T11:04:39.533+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-19T11:04:39.560+01:00  INFO 12028 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-19T11:04:39.567+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T11:04:39.571+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-19T11:04:39.591+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-19T11:04:39.689+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 21.0.12.1 with PID 12028 (C:\Users\DELL\Desktop\GestiondeProjetsAgile\target\classes started by DELL in C:\Users\DELL\Desktop\GestiondeProjetsAgile)
+2026-12-19T11:04:39.690+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T11:04:39.968+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19T11:04:40.000+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 8 JPA repository interfaces.
+2026-12-19T11:04:40.190+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-19T11:04:40.191+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T11:04:40.192+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-12-19T11:04:40.211+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 517 ms
+2026-12-19T11:04:40.309+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-19T11:04:40.338+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-19T11:04:40.339+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-19T11:04:40.344+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@12a293a8
+2026-12-19T11:04:40.344+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-19T11:04:40.346+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-19T11:04:40.346+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-19T11:04:40.347+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -69,48 +73,36 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-18T21:39:17.375+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:39:18.543+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:39:19.728+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:39:20.450+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'filterChain' defined in class path resource [com/example/GestiondeProjetsAgile/config/SecurityConfig.class]: Unsatisfied dependency expressed through method 'filterChain' parameter 2: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
-2026-12-18T21:39:20.453+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:39:20.454+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
-2026-12-18T21:39:20.461+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
-2026-12-18T21:39:20.465+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
-2026-12-18T21:39:20.476+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2026-12-18T21:39:20.534+01:00 ERROR 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Parameter 2 of method filterChain in com.example.GestiondeProjetsAgile.config.SecurityConfig required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
-
-
-Action:
-
-Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
-
-2026-12-18T21:39:29.129+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:39:29.131+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:39:30.499+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:39:30.624+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 118 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:39:31.056+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:39:31.063+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:39:31.064+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:39:31.144+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2006 ms
-2026-12-18T21:39:31.355+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:39:31.474+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:39:31.476+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
-2026-12-18T21:39:31.483+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@991b652
-2026-12-18T21:39:31.483+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
-2026-12-18T21:39:31.488+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:39:31.489+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:39:31.490+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-19T11:04:40.520+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-19T11:04:40.871+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T11:04:41.068+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-19T11:04:41.358+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19T11:04:41.824+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-12-19T11:04:41.856+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-19T11:04:41.860+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 2.205 seconds (process running for 873.425)
+2026-12-19T11:04:41.863+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-19T11:04:43.615+01:00  INFO 12028 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2026-12-19T11:04:43.617+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-19T11:04:43.655+01:00  INFO 12028 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-19T11:04:43.662+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T11:04:43.663+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-19T11:04:43.668+01:00  INFO 12028 --- [GestiondeProjetsAgile] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-19T11:04:43.833+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 21.0.12.1 with PID 12028 (C:\Users\DELL\Desktop\GestiondeProjetsAgile\target\classes started by DELL in C:\Users\DELL\Desktop\GestiondeProjetsAgile)
+2026-12-19T11:04:43.833+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T11:04:44.304+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-19T11:04:44.371+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 8 JPA repository interfaces.
+2026-12-19T11:04:44.702+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-19T11:04:44.704+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T11:04:44.704+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-12-19T11:04:44.747+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 909 ms
+2026-12-19T11:04:44.954+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-19T11:04:45.013+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-19T11:04:45.014+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-19T11:04:45.023+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6ed864ad
+2026-12-19T11:04:45.024+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-19T11:04:45.028+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-19T11:04:45.029+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-19T11:04:45.031+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -122,337 +114,14 @@ Consider defining a bean of type 'org.springframework.security.core.userdetails.
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-18T21:39:33.683+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:39:34.319+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:39:34.658+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:39:34.985+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:39:36.299+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:39:36.384+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:39:36.390+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 7.354 seconds (process running for 142.259)
-2026-12-18T21:39:36.394+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:41:40.102+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
-2026-12-18T21:41:40.105+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:41:40.116+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:41:40.123+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:41:40.124+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
-2026-12-18T21:41:40.128+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
-2026-12-18T21:41:40.383+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:41:40.384+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:41:41.334+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:41:41.421+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 84 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:41:41.913+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:41:41.921+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:41:41.922+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:41:42.128+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1735 ms
-2026-12-18T21:41:42.367+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:41:42.466+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:41:42.469+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
-2026-12-18T21:41:42.477+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c349a70
-2026-12-18T21:41:42.477+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
-2026-12-18T21:41:42.482+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:41:42.482+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:41:42.484+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-18T21:41:42.881+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:41:43.645+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:41:44.062+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [C:\Users\sara\Desktop\gestion-projets-agile\target\classes\com\example\GestiondeProjetsAgile\controller\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'authServiceImpl' defined in file [C:\Users\sara\Desktop\gestion-projets-agile\target\classes\com\example\GestiondeProjetsAgile\service\impl\AuthServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.security.authentication.AuthenticationManager' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
-2026-12-18T21:41:44.063+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:41:44.064+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
-2026-12-18T21:41:44.078+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
-2026-12-18T21:41:44.079+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
-2026-12-18T21:41:44.086+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2026-12-18T21:41:44.107+01:00 ERROR 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-<<<<<<< HEAD
-2026-12-17T19:15:51.973+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 21.0.12.1 with PID 18004 (C:\Users\DELL\Desktop\GestiondeProjetsAgile\target\classes started by DELL in C:\Users\DELL\Desktop\GestiondeProjetsAgile)
-2026-12-17T19:15:51.976+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-17T19:15:52.019+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2026-12-17T19:15:52.019+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2026-12-17T19:15:52.642+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-17T19:15:52.701+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 7 JPA repository interfaces.
-2026-12-17T19:15:53.305+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-17T19:15:53.316+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-17T19:15:53.317+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-17T19:15:53.350+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1330 ms
-2026-12-17T19:15:53.498+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-17T19:15:53.540+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
-2026-12-17T19:15:53.873+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-17T19:15:53.896+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-17T19:15:54.026+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@385d1fc8
-2026-12-17T19:15:54.028+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-17T19:15:54.058+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-17T19:15:54.062+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-17T19:15:54.077+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-=======
-Description:
-
-Parameter 0 of constructor in com.example.GestiondeProjetsAgile.service.impl.AuthServiceImpl required a bean of type 'org.springframework.security.authentication.AuthenticationManager' that could not be found.
-
-
-Action:
-
-Consider defining a bean of type 'org.springframework.security.authentication.AuthenticationManager' in your configuration.
-
-2026-12-18T21:41:48.110+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:41:48.110+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:41:48.977+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:41:49.070+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 88 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:41:49.547+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:41:49.550+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:41:49.550+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:41:49.612+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1499 ms
-2026-12-18T21:41:49.895+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:41:49.977+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:41:49.978+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
-2026-12-18T21:41:49.983+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@56811769
-2026-12-18T21:41:49.983+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
-2026-12-18T21:41:49.987+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:41:49.988+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:41:49.989+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
->>>>>>> 8b16fc298bd280e824045ae8653a39d11b56b396
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-<<<<<<< HEAD
-2026-12-17T19:15:55.009+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-17T19:15:55.283+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-17T19:15:55.378+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-17T19:15:55.624+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-17T19:15:56.416+01:00  WARN 18004 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-17T19:15:57.143+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-17T19:15:57.207+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-17T19:15:57.212+01:00  INFO 18004 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 5.651 seconds (process running for 6.348)
-2026-12-17T19:16:47.640+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-17T19:16:47.641+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-17T19:16:47.643+01:00  INFO 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-2026-12-17T19:19:58.034+01:00  WARN 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'backlogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "{backlogId}"]
-2026-12-17T19:20:00.687+01:00  WARN 18004 --- [GestiondeProjetsAgile] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'backlogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: "{backlogId}"]
-2026-12-17T19:26:25.437+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-17T19:26:25.459+01:00  INFO 18004 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-17T19:26:25.464+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-17T19:26:25.467+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-17T19:26:25.472+01:00  INFO 18004 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-=======
-2026-12-18T21:41:50.453+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:41:51.092+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:41:51.776+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:41:52.693+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:41:54.092+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:41:54.192+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:41:54.198+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 6.143 seconds (process running for 280.066)
-2026-12-18T21:41:54.200+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:43:10.730+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
-2026-12-18T21:43:10.732+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-12] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:43:10.747+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:43:10.762+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-12] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:10.764+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-12] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
-2026-12-18T21:43:10.772+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-12] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
-2026-12-18T21:43:10.995+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:43:10.996+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:43:11.916+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:43:12.002+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:43:12.375+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:43:12.378+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:43:12.379+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:43:12.443+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1444 ms
-2026-12-18T21:43:12.804+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:43:12.924+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:43:12.926+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
-2026-12-18T21:43:12.937+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54cc4615
-2026-12-18T21:43:12.938+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
-2026-12-18T21:43:12.941+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:43:12.942+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:43:12.943+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-18T21:43:13.339+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:43:13.953+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:14.406+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:43:14.939+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:43:16.657+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:43:16.775+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:43:16.782+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 5.884 seconds (process running for 362.65)
-2026-12-18T21:43:16.784+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:43:19.626+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
-2026-12-18T21:43:19.687+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-19] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:43:19.770+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:43:19.821+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-19] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:19.822+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
-2026-12-18T21:43:19.835+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
-2026-12-18T21:43:20.046+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:43:20.047+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:43:20.830+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:43:20.919+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 87 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:43:21.360+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:43:21.363+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:43:21.365+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:43:21.441+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1388 ms
-2026-12-18T21:43:21.697+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:43:21.815+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:43:21.825+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
-2026-12-18T21:43:21.835+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4df13443
-2026-12-18T21:43:21.836+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
-2026-12-18T21:43:21.845+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:43:21.847+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:43:21.849+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-18T21:43:22.289+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:43:22.865+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:23.346+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:43:23.835+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:43:25.273+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:43:25.361+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:43:25.368+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 5.386 seconds (process running for 371.236)
-2026-12-18T21:43:25.370+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:43:52.373+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
-2026-12-18T21:43:52.375+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-23] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:43:52.390+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:43:52.395+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-23] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:52.396+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
-2026-12-18T21:43:52.402+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
-2026-12-18T21:43:52.636+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:43:52.637+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:43:53.482+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:43:53.585+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 99 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:43:54.139+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:43:54.141+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:43:54.141+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:43:54.221+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1581 ms
-2026-12-18T21:43:54.639+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:43:54.739+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:43:54.741+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
-2026-12-18T21:43:54.757+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51f866a3
-2026-12-18T21:43:54.757+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
-2026-12-18T21:43:54.768+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:43:54.770+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:43:54.771+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-18T21:43:55.180+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:43:55.972+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:43:56.909+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:43:57.820+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:44:16.344+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:44:20.912+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:44:21.310+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 28.662 seconds (process running for 427.178)
-2026-12-18T21:44:21.427+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:45:37.646+01:00  INFO 15868 --- [GestiondeProjetsAgile] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
-2026-12-18T21:45:37.650+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-27] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T21:45:37.663+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T21:45:37.672+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-27] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:45:37.674+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-27] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
-2026-12-18T21:45:37.679+01:00  INFO 15868 --- [GestiondeProjetsAgile] [Thread-27] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
-2026-12-18T21:45:37.969+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Starting GestiondeProjetsAgileApplication using Java 25.0.4.1 with PID 15868 (C:\Users\sara\Desktop\gestion-projets-agile\target\classes started by sara in C:\Users\sara\Desktop\gestion-projets-agile)
-2026-12-18T21:45:37.970+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-12-18T21:45:39.620+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-18T21:45:39.868+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 243 ms. Found 7 JPA repository interfaces.
-2026-12-18T21:45:40.456+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-18T21:45:40.457+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-18T21:45:40.457+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
-2026-12-18T21:45:40.558+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2584 ms
-2026-12-18T21:45:41.057+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-18T21:45:41.187+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-18T21:45:41.189+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
-2026-12-18T21:45:41.200+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@acd2684
-2026-12-18T21:45:41.200+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
-2026-12-18T21:45:41.203+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
-2026-12-18T21:45:41.204+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-12-18T21:45:41.205+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/gestion_projets_agile]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 5.5.5
-	Default catalog/schema: gestion_projets_agile/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-12-18T21:45:41.778+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-18T21:45:42.679+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T21:45:43.465+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
-2026-12-18T21:45:44.625+01:00  WARN 15868 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-18T21:45:47.866+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
-2026-12-18T21:45:47.988+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-18T21:45:47.997+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 10.129 seconds (process running for 513.865)
-2026-12-18T21:45:47.999+01:00  INFO 15868 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-12-18T21:48:57.827+01:00  INFO 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat-2].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-12-18T21:48:57.827+01:00  INFO 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-12-18T21:48:57.833+01:00  INFO 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
-2026-12-18T21:49:01.304+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-3] o.s.s.c.bcrypt.BCryptPasswordEncoder     : Encoded password does not look like BCrypt
-2026-12-18T21:49:01.525+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
-2026-12-18T21:54:13.928+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-12-18T21:54:41.269+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-12-18T21:54:42.883+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-12-18T21:54:50.341+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-12-18T21:55:13.267+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-12-18T21:57:08.705+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.example.GestiondeProjetsAgile.exception.ResourceNotFoundException: Member not found in this project]
-2026-12-18T21:57:36.192+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.example.GestiondeProjetsAgile.exception.ResourceNotFoundException: Member not found in this project]
-2026-12-18T21:57:54.840+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T21:58:27.957+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T21:58:30.041+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T21:58:39.052+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.example.GestiondeProjetsAgile.exception.ResourceNotFoundException: Member not found in this project]
-2026-12-18T22:00:02.211+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T22:00:19.136+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T22:01:33.620+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.example.GestiondeProjetsAgile.exception.ResourceNotFoundException: Member not found in this project]
-2026-12-18T22:12:33.959+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T22:13:28.634+01:00  WARN 15868 --- [GestiondeProjetsAgile] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authorization.AuthorizationDeniedException: Access Denied]
-2026-12-18T22:19:05.287+01:00  INFO 15868 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-18T22:19:05.306+01:00  INFO 15868 --- [GestiondeProjetsAgile] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-18T22:19:05.317+01:00  INFO 15868 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-18T22:19:05.321+01:00  INFO 15868 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
-2026-12-18T22:19:05.324+01:00  INFO 15868 --- [GestiondeProjetsAgile] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
->>>>>>> 8b16fc298bd280e824045ae8653a39d11b56b396
+2026-12-19T11:04:45.357+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-19T11:04:45.717+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-19T11:04:46.108+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-19T11:04:46.592+01:00  WARN 12028 --- [GestiondeProjetsAgile] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-19T11:04:47.591+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-12-19T11:04:47.658+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-19T11:04:47.663+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] c.e.G.GestiondeProjetsAgileApplication   : Started GestiondeProjetsAgileApplication in 3.879 seconds (process running for 879.228)
+2026-12-19T11:04:47.666+01:00  INFO 12028 --- [GestiondeProjetsAgile] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-19T11:05:00.610+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-19T11:05:00.611+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-19T11:05:00.612+01:00  INFO 12028 --- [GestiondeProjetsAgile] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
