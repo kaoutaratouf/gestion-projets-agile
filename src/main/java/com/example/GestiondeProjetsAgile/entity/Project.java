@@ -44,9 +44,26 @@ public class Project {
             productBacklog.setProjet(this);
         }
     }
+
     // Association "participe à" via MembreProjet
     @OneToMany(mappedBy = "projet", cascade = CascadeType.ALL, orphanRemoval = true)
     @ToString.Exclude
     @Builder.Default
     private List<MembreProjet> membres = new ArrayList<>();
+
+    // Composition "planifie" : 1 Projet --- 0..* Sprint
+    @OneToMany(mappedBy = "projet", cascade = CascadeType.ALL, orphanRemoval = true)
+    @ToString.Exclude
+    @Builder.Default
+    private List<Sprint> sprints = new ArrayList<>();
+
+    public void addSprint(Sprint sprint) {
+        sprints.add(sprint);
+        sprint.setProjet(this);
+    }
+
+    public void removeSprint(Sprint sprint) {
+        sprints.remove(sprint);
+        sprint.setProjet(null);
+    }
 }

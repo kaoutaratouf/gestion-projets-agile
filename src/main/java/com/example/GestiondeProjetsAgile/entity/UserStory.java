@@ -40,12 +40,19 @@ public class UserStory {
     @Column(nullable = false)
     private Statut statut = Statut.TO_DO;
 
+    // Ajouté : présent dans le diagramme, utilisé par getPointsRestants()
+    private Integer storyPoints;
 
     private LocalDate dateTerminaison;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "epic_id")
     private Epic epic;
+
+    // Ajouté : agrégation "sélectionne" (0..1 côté SprintBacklog)
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "sprint_backlog_id")
+    private SprintBacklog sprintBacklog;
 
     public String getRecit() {
         return "En tant que " + asA + ", je veux " + iWantTo + " afin de " + soThat;
